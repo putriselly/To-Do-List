@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-
 <html lang="en">
     <head>
         <meta charset="UTF-8">
@@ -8,16 +7,32 @@
         <link rel="stylesheet" href="todo.css">
     </head>
     <body>
-        <h1>TO-DO LIST</h1>
-        <div class="todo">
-            <input type="text" id="tugas" placeholder="masukan tugas di sini">
-            <div class="button">
-                <button onclick="addtask()">tambahkan tugas</button>
+
+        <!-- HERO HEADER -->
+        <div class="hero">
+            <div class="hero-icons">
+                <span>📚</span>
+                <span>✏️</span>
+                <span>🎓</span>
+                <span>📝</span>
+                <span>🔬</span>
+            </div>
+            <h1>TO-DO LIST
+                <span>Atur tugas belajarmu hari ini</span>
+            </h1>
+        </div>
+        <div class="konten">
+            <div class="todo">
+                <div class="todo-label">Tambah Tugas Baru</div>
+                <input type="text" id="tugas" placeholder="masukan tugas di sini">
+                <div class="button">
+                    <button onclick="addtask()">+ Tambahkan Tugas</button>
+                </div>
             </div>
         </div>
-        <div id="listtugas">
 
-        </div>
+        <div id="listtugas"></div>
+
         <script src="todo.js"></script>
     </body>
 </html>
